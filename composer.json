@@ -1,0 +1,16 @@
+{
+    "name": "jennyodh/maison-alca",
+    "description": "A fictional boutique hotel website developed as part of a web development assignment at Yrgo.",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "jenodh",
+            "email": "jennyodh@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "vlucas/phpdotenv": "^5.8"
+    }
+}
