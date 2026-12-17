@@ -11,6 +11,7 @@
     ],
     "minimum-stability": "stable",
     "require": {
-        "vlucas/phpdotenv": "^5.8"
+        "vlucas/phpdotenv": "^5.8",
+        "guzzlehttp/guzzle": "^8.8"
     }
 }
