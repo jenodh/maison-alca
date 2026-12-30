@@ -17,3 +17,12 @@ $pdo->query("CREATE TABLE IF NOT EXISTS guests (
 id INTEGER PRIMARY KEY,
 name TEXT NOT NULL
 )");
+
+$pdo->query("CREATE TABLE IF NOT EXISTS bookings (
+    id INTEGER PRIMARY KEY,
+    room_id INTEGER NOT NULL REFERENCES rooms(id),
+    guest_id INTEGER NOT NULL REFERENCES guests(id),
+    arrival_date TEXT NOT NULL,
+    departure_date TEXT NOT NULL,
+    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+)");
