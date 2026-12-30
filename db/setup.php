@@ -12,3 +12,8 @@ $pdo->query("CREATE TABLE IF NOT EXISTS rooms (
     price INTEGER NOT NULL CHECK (price > 0),
     description TEXT
 )");
+
+$pdo->query("CREATE TABLE IF NOT EXISTS guests (
+id INTEGER PRIMARY KEY,
+name TEXT NOT NULL
+)");
