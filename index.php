@@ -6,6 +6,7 @@ require_once __DIR__ . '/config/init.php';
 require_once __DIR__ . '/config/database.php';
 require_once __DIR__ . '/services/centralbank.php';
 require_once __DIR__ . '/services/rooms.php';
+require_once __DIR__ . '/services/features.php';
 
 $rooms = getRooms($pdo);
 
@@ -18,3 +19,5 @@ foreach ($rooms as $room) { ?>
     </article>
 <?php
 }
+
+$featureOptions = getFeatureOptions($pdo);
