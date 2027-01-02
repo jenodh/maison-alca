@@ -2,8 +2,6 @@
 
 declare(strict_types=1);
 
-use GuzzleHttp\Psr7\Query;
-
 // Set up project and database connection
 require_once dirname(__DIR__) . '/config/init.php';
 require_once dirname(__DIR__) . '/config/database.php';
