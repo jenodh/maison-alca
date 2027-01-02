@@ -7,6 +7,7 @@ require_once __DIR__ . '/config/database.php';
 require_once __DIR__ . '/services/centralbank.php';
 require_once __DIR__ . '/services/rooms.php';
 require_once __DIR__ . '/services/features.php';
+require_once __DIR__ . '/services/bookings.php';
 
 $rooms = getRooms($pdo);
 
